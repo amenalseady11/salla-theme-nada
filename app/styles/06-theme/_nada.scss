@@ -1,0 +1,80 @@
+/*
+ * Nada (ندى) — what this theme changes on top of Raed's styles.
+ * Imported last from app/styles/app.scss, so equal selectors here win.
+ * Colours come from the tokens in 01-settings/global.scss (they follow the
+ * merchant's colour scheme and dark mode); the store colour is `primary`.
+ */
+
+:root {
+  --theme-accent: #d9879b;
+}
+
+/* The theme's button: home blocks of this theme use it for their call to action. */
+.theme-btn {
+  @apply inline-flex items-center justify-center gap-2 bg-primary px-7 py-3 text-sm font-bold text-primary-reverse transition-opacity hover:opacity-90;
+  border-radius: var(--s-radius);
+}
+
+/* Soft and airy: pill buttons, very round corners, pastel accents. */
+.theme-btn {
+  @apply rounded-full;
+}
+
+.s-block__title h2 {
+  @apply text-2xl font-bold;
+}
+
+.s-product-card-entry {
+  @apply shadow-none;
+  background: rgb(var(--theme-surface));
+}
+
+.s-product-card-image {
+  @apply overflow-hidden rounded;
+}
+
+/* The care routine (home.nada-hero). */
+.nada-hero {
+  @apply grid items-center gap-8 overflow-hidden rounded-large px-6 py-10 lg:grid-cols-2 lg:px-14;
+  background: linear-gradient(135deg, rgb(217 135 155 / 0.16), rgb(var(--theme-surface-alt)));
+}
+
+.nada-hero__eyebrow {
+  @apply mb-2 text-sm font-bold;
+  color: var(--theme-accent);
+}
+
+.nada-hero__title {
+  @apply mb-4 text-3xl font-bold leading-snug text-main lg:text-5xl;
+}
+
+.nada-hero__desc {
+  @apply mb-6 max-w-lg text-base leading-8 text-muted;
+}
+
+.nada-hero__concerns {
+  @apply mb-8 flex flex-wrap gap-2;
+}
+
+.nada-hero__pill {
+  @apply rounded-full bg-surface px-4 py-2 text-sm text-main transition-colors;
+  border: 1px solid rgb(var(--theme-line));
+
+  &:hover {
+    border-color: var(--theme-accent);
+  }
+}
+
+.nada-hero__media {
+  @apply relative mx-auto w-full max-w-sm;
+
+  img {
+    @apply aspect-[8/9] w-full object-cover;
+    border-radius: 58% 42% 46% 54% / 48% 44% 56% 52%;
+  }
+}
+
+.nada-hero__badge {
+  @apply absolute top-6 rounded-full bg-surface px-4 py-2 text-xs font-bold text-main shadow-md;
+  inset-inline-end: -6px;
+}

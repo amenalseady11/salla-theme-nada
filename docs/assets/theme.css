@@ -1,0 +1,26 @@
+:root{--bg:#fff7f7;--surface:#ffffff;--alt:#fdeef1;--text:#3a2430;--muted:#8a7480;--line:#f1dfe4;--primary:#c76f86;--on-primary:#ffffff;--accent:#d9879b;--product-bg:#fdf0f3;--footer-bg:#fdeef1;--radius:24px;--radius-lg:32px;--font-head:'Readex Pro';--font-body:'Readex Pro';color-scheme:light}
+/* Nada: soft pastel, pill buttons, very round corners */
+.announce{background:var(--accent)}
+.logo{color:var(--primary);font-weight:600}
+.btn{border-radius:999px}
+.card{border-color:transparent;border-radius:var(--radius-lg);box-shadow:0 10px 30px -24px rgb(120 60 80 / .5)}
+.card__media{border-radius:var(--radius)}
+.card__body{padding:16px}
+.card__add{border-radius:999px}
+.badge{background:var(--surface);color:var(--primary);box-shadow:0 4px 12px rgb(0 0 0 / .08)}
+.badge--sale{background:var(--primary);color:#fff}
+.cat{border-radius:999px;border:0;background:var(--alt);min-height:60px}
+.hero{padding:28px 0 8px}
+.hero__card{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:48px 56px;border-radius:var(--radius-lg);background:linear-gradient(135deg,rgb(217 135 155 / .22),var(--alt))}
+.hero__eyebrow{color:var(--primary);font-weight:700;margin-bottom:8px}
+.hero__title{font-size:clamp(30px,4.4vw,52px);font-weight:600;margin-bottom:14px}
+.hero__desc{color:var(--muted);margin-bottom:22px;max-width:500px}
+.hero__pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.hero__pill{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:14px}
+.hero__pill:hover{border-color:var(--accent)}
+.hero__media{position:relative;max-width:400px;margin-inline:auto;width:100%}
+.hero__media img{aspect-ratio:8/9;object-fit:cover;border-radius:58% 42% 46% 54% / 48% 44% 56% 52%}
+.hero__badge{position:absolute;top:24px;inset-inline-end:-6px;background:var(--surface);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;box-shadow:0 8px 20px rgb(0 0 0 / .08)}
+@media (max-width:860px){.hero__card{grid-template-columns:1fr;padding:28px 22px}.hero__media{max-width:300px;order:-1}}
+.feature__icon{border-radius:50%}
+.review{border:0;background:var(--alt)}
