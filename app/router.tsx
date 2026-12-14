@@ -82,7 +82,7 @@ registerHomeComponents({
   'slider-products-with-header': SliderProductsWithHeader,
   'enhanced-square-banners': EnhancedSquareBanners,
   blog: Blog,
-  // The Nada theme's own block (twilight.json `home.nada-hero`).
+  // The Lavira theme's own block (twilight.json `home.nada-hero`).
   'nada-hero': NadaHero,
 });
 

@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# ندى | Nada
+# لافيرا | Lavira
 
 ثيم ناعم بألوان هادئة لمتاجر العناية والتجميل على منصة سلة.
 
@@ -79,7 +79,7 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 ---
 
-# Nada (ندى)
+# Lavira (لافيرا)
 
 A soft, pastel Salla theme for skincare and beauty stores.
 
